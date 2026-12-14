@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DocScanner</string>
+    <string name="app_about">DocScanner mengubah dokumen kertas menjadi berkas PDF atau JPG yang rapi. Semua diproses di perangkat Anda: tidak ada yang diunggah ke server.</string>
+    <string name="app_version">Versi %1$s</string>
+
+    <!-- Home -->
+    <string name="home_title">Dokumen saya</string>
+    <string name="home_search_hint">Cari judul atau teks</string>
+    <string name="home_empty_title">Belum ada dokumen</string>
+    <string name="home_empty_body">Ketuk tombol pindai untuk mengambil halaman pertama.</string>
+    <string name="home_no_results_title">Tidak ditemukan</string>
+    <string name="home_no_results_body">Tidak ada dokumen yang cocok dengan pencarian Anda.</string>
+    <string name="home_fab_scan">Pindai dokumen</string>
+    <string name="home_menu_settings">Pengaturan</string>
+    <string name="home_sort_recent">Terbaru</string>
+    <string name="home_sort_name">Nama A-Z</string>
+    <string name="home_sort">Urutkan</string>
+    <string name="home_delete">Hapus</string>
+    <string name="home_rename">Ganti nama</string>
+    <string name="home_delete_confirm_title">Hapus dokumen?</string>
+    <string name="home_delete_confirm_body">“%1$s” beserta semua halamannya akan dihapus dari perangkat ini.</string>
+    <string name="home_rename_dialog_title">Ganti nama dokumen</string>
+    <plurals name="pages_count">
+        <item quantity="other">%1$d halaman</item>
+    </plurals>
+
+    <!-- Scan -->
+    <string name="scan_capture">Ambil halaman</string>
+    <string name="scan_flash_on">Nyalakan lampu</string>
+    <string name="scan_flash_off">Matikan lampu</string>
+    <string name="scan_done">Selesai</string>
+    <string name="scan_auto">Pemindai otomatis</string>
+    <string name="scan_auto_unavailable">Pemindai otomatis memerlukan Google Play services dan tidak tersedia di perangkat ini. Gunakan mode manual.</string>
+    <string name="scan_pages_scanned">Tersimpan: %1$d</string>
+    <string name="scan_import">Impor dari galeri</string>
+    <string name="scan_import_failed">Gambar yang dipilih tidak dapat diimpor.</string>
+    <string name="scan_permission_title">Izin kamera diperlukan</string>
+    <string name="scan_permission_body">DocScanner memerlukan kamera untuk memindai dokumen. Izin hanya dipakai saat Anda memindai.</string>
+    <string name="scan_permission_grant">Izinkan kamera</string>
+    <string name="scan_permission_settings">Buka pengaturan</string>
+    <string name="scan_camera_error">Kamera tidak dapat dijalankan.</string>
+    <string name="scan_processing">Memproses halaman…</string>
+    <string name="scan_corner_title">Sesuaikan sudut</string>
+    <string name="scan_corner_hint">Geser empat titik ke sudut kertas.</string>
+    <string name="scan_corner_apply">Terapkan</string>
+    <string name="scan_corner_cancel">Batal</string>
+    <string name="scan_corner_reset">Atur ulang</string>
+    <string name="scan_auto_failed">Pemindai otomatis tidak mengembalikan halaman.</string>
+
+    <!-- Editor -->
+    <string name="editor_title">Ubah halaman</string>
+    <string name="editor_page_of">Halaman %1$d dari %2$d</string>
+    <string name="editor_add_page">Tambah halaman</string>
+    <string name="editor_rotate">Putar</string>
+    <string name="editor_crop">Potong</string>
+    <string name="editor_delete_page">Hapus halaman</string>
+    <string name="editor_save">Simpan</string>
+    <string name="editor_empty_title">Dokumen ini belum punya halaman</string>
+    <string name="editor_empty_body">Tambahkan satu halaman untuk melanjutkan.</string>
+    <string name="editor_saving">Menyimpan…</string>
+    <string name="editor_applying">Menerapkan…</string>
+    <string name="editor_filters">Filter</string>
+    <string name="editor_signature">Tanda tangan</string>
+    <string name="editor_remove_signature">Hapus tanda tangan</string>
+    <string name="editor_move_signature">Atur posisi</string>
+
+    <!-- Signature -->
+    <string name="signature_title">Tanda tangan</string>
+    <string name="signature_hint">Gambar tanda tangan dengan jari.</string>
+    <string name="signature_clear">Hapus</string>
+    <string name="signature_apply">Pakai tanda tangan</string>
+    <string name="signature_position_title">Atur posisi tanda tangan</string>
+    <string name="signature_position_hint">Geser dengan satu jari, cubit dengan dua jari untuk mengubah ukuran.</string>
+    <string name="signature_position_reset">Atur ulang</string>
+    <string name="signature_position_save">Simpan posisi</string>
+    <string name="signature_position_min">Ukuran minimum tercapai</string>
+
+    <string name="filter_color">Warna asli</string>
+    <string name="filter_grayscale">Grayscale</string>
+    <string name="filter_bw">Hitam-putih</string>
+    <string name="filter_enhanced">Tingkatkan kontras</string>
+
+    <!-- Save -->
+    <string name="save_title">Simpan dokumen</string>
+    <string name="save_name_label">Nama dokumen</string>
+    <string name="save_format">Format</string>
+    <string name="save_format_pdf">PDF</string>
+    <string name="save_format_jpg">JPG</string>
+    <string name="save_action">Simpan dokumen</string>
+    <string name="save_error_empty">Isikan nama dokumen.</string>
+    <string name="save_error_no_pages">Pindai minimal satu halaman dulu.</string>
+
+    <!-- Detail -->
+    <string name="detail_rename">Ganti nama</string>
+    <string name="detail_share">Bagikan</string>
+    <string name="detail_delete">Hapus</string>
+    <string name="detail_export">Ekspor</string>
+    <string name="detail_ocr">Ekstrak teks</string>
+    <string name="detail_ocr_title">Teks hasil ekstraksi</string>
+    <string name="detail_ocr_empty">Tidak ada teks yang ditemukan pada halaman ini.</string>
+    <string name="detail_exporting">Menyiapkan berkas…</string>
+    <string name="detail_share_error">Tidak dapat menyiapkan berkas untuk dibagikan.</string>
+    <string name="detail_export_done">PDF disimpan</string>
+    <string name="detail_share_as">Bagikan sebagai</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Pengaturan</string>
+    <string name="settings_quality">Kualitas pindai</string>
+    <string name="settings_quality_low">Rendah – berkas kecil</string>
+    <string name="settings_quality_medium">Sedang – seimbang</string>
+    <string name="settings_quality_high">Tinggi – detail terbaik</string>
+    <string name="settings_format">Format default</string>
+    <string name="settings_filter">Filter default</string>
+    <string name="settings_about">Tentang</string>
+
+    <string name="action_back">Kembali</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_confirm">Terapkan</string>
+    <string name="action_ok">OK</string>
+    <string name="action_delete">Hapus</string>
+    <string name="common_error">Terjadi kesalahan.</string>
+    <string name="common_loading">Memuat…</string>
+</resources>
