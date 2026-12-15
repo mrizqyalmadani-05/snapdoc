@@ -1,4 +1,4 @@
-# DocScanner
+# SnapDoc
 
 Aplikasi pemindai dokumen Android: kamera → crop perspektif → filter → PDF/JPG,
 tersimpan lokal, bisa dibagikan. Gratis, tanpa iklan, tanpa akun, tanpa server.
@@ -52,7 +52,7 @@ Bila file itu tidak ada, `assembleRelease` tetap berjalan tetapi menghasilkan
 `app-release-unsigned.apk`. Simpan `keystore/` dan `keystore.properties` di tempat
 aman: kunci yang sama wajib dipakai untuk membangun update aplikasi.
 
-APK rilis yang siap dibagikan disalin ke `dist/DocScanner-<versi>.apk`.
+APK rilis yang siap dibagikan disalin ke `dist/SnapDoc-<versi>.apk`.
 
 `local.properties` berisi `sdk.dir=...` sesuai mesin Anda.
 
