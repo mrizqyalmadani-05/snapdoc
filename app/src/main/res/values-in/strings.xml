@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">DocScanner</string>
-    <string name="app_about">DocScanner mengubah dokumen kertas menjadi berkas PDF atau JPG yang rapi. Semua diproses di perangkat Anda: tidak ada yang diunggah ke server.</string>
+    <string name="app_name">SnapDoc</string>
+    <string name="app_about">SnapDoc mengubah dokumen kertas menjadi berkas PDF atau JPG yang rapi. Semua diproses di perangkat Anda: tidak ada yang diunggah ke server.</string>
     <string name="app_version">Versi %1$s</string>
 
     <!-- Home -->
@@ -36,7 +36,7 @@
     <string name="scan_import">Impor dari galeri</string>
     <string name="scan_import_failed">Gambar yang dipilih tidak dapat diimpor.</string>
     <string name="scan_permission_title">Izin kamera diperlukan</string>
-    <string name="scan_permission_body">DocScanner memerlukan kamera untuk memindai dokumen. Izin hanya dipakai saat Anda memindai.</string>
+    <string name="scan_permission_body">SnapDoc memerlukan kamera untuk memindai dokumen. Izin hanya dipakai saat Anda memindai.</string>
     <string name="scan_permission_grant">Izinkan kamera</string>
     <string name="scan_permission_settings">Buka pengaturan</string>
     <string name="scan_camera_error">Kamera tidak dapat dijalankan.</string>

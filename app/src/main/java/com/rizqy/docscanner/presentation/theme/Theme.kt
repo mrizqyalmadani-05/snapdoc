@@ -44,7 +44,7 @@ private val DarkScheme = darkColorScheme(
 )
 
 @Composable
-fun DocScannerTheme(
+fun SnapDocTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
     content: @Composable () -> Unit,
 ) {

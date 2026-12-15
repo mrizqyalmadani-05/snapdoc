@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">DocScanner</string>
-    <string name="app_about">DocScanner turns paper documents into clean PDF or JPG files. Everything is processed on your device: nothing is uploaded to any server.</string>
+    <string name="app_name">SnapDoc</string>
+    <string name="app_about">SnapDoc turns paper documents into clean PDF or JPG files. Everything is processed on your device: nothing is uploaded to any server.</string>
     <string name="app_version">Version %1$s</string>
 
     <!-- Home -->
@@ -37,7 +37,7 @@
     <string name="scan_import">Import from gallery</string>
     <string name="scan_import_failed">The selected pictures could not be imported.</string>
     <string name="scan_permission_title">Camera permission needed</string>
-    <string name="scan_permission_body">DocScanner needs the camera to scan your documents. The permission is used only while you scan.</string>
+    <string name="scan_permission_body">SnapDoc needs the camera to scan your documents. The permission is used only while you scan.</string>
     <string name="scan_permission_grant">Allow camera</string>
     <string name="scan_permission_settings">Open settings</string>
     <string name="scan_camera_error">The camera could not be started.</string>
